@@ -46,6 +46,13 @@
         "title": "攞個商業牌照",
         "text": "瞭解你經營生意可能需要嘅牌照同許可證。",
         "linkText": "學多啲"
+      },
+      {
+        "id": "business-plan",
+        "href": "/learn/business-plan",
+        "title": "寫個商業計劃",
+        "text": "學習點樣制定一個概述你目標同策略嘅商業計劃。",
+        "linkText": "學多啲"
       }
     ]
   }
