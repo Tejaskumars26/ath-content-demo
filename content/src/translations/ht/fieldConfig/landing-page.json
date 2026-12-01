@@ -25,41 +25,6 @@
         "title": "Konprann bezwen ou yo",
         "text": "Aprann ki anrejistreman, pèmi, ak dokiman ki ka aplike pou kalite biznis ou an.",
         "linkText": "Aprann plis"
-      },
-      {
-        "id": "taxes",
-        "href": "/learn/taxes",
-        "title": "Aprann sou taks yo",
-        "text": "Konprann taks ki aplike pou biznis ou a ak kijan pou ranpli yo.",
-        "linkText": "Aprann plis"
-      },
-      {
-        "id": "resources",
-        "href": "/resources",
-        "title": "Aksè resous yo",
-        "text": "Jwenn zouti, modèl, ak gid pou ede w kòmanse epi devlope biznis ou.",
-        "linkText": "Gade tout resous yo"
-      },
-      {
-        "id": "business-licenses",
-        "href": "/learn/business-licenses",
-        "title": "Jwenn yon lisans biznis",
-        "text": "Aprann plis sou lisans ak pèmi ou ka bezwen pou opere biznis ou.",
-        "linkText": "Aprann plis"
-      },
-      {
-        "id": "business-plan",
-        "href": "/learn/business-plan",
-        "title": "Ekri yon plan biznis",
-        "text": "Aprann kijan pou kreye yon plan biznis ki dekri objektif ak estrateji ou yo.",
-        "linkText": "Aprann plis"
-      },
-      {
-        "id": "business-idea",
-        "href": "/learn/business-idea",
-        "title": "Valide lide biznis ou an",
-        "text": "Aprann kijan pou teste lide biznis ou epi detèmine si li gen potansyèl.",
-        "linkText": "Aprann plis"
       }
     ]
   }
