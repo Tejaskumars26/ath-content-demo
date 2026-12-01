@@ -46,6 +46,13 @@
         "title": "取得营业执照",
         "text": "了解您经营业务可能需要的执照和许可证。",
         "linkText": "了解更多"
+      },
+      {
+        "id": "business-plan",
+        "href": "/learn/business-plan",
+        "title": "撰写商业计划书",
+        "text": "学习如何制定一份概述您的目标和策略的商业计划。",
+        "linkText": "了解更多"
       }
     ]
   }

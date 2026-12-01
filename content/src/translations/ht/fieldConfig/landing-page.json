@@ -46,6 +46,13 @@
         "title": "Jwenn yon lisans biznis",
         "text": "Aprann plis sou lisans ak pèmi ou ka bezwen pou opere biznis ou.",
         "linkText": "Aprann plis"
+      },
+      {
+        "id": "business-plan",
+        "href": "/learn/business-plan",
+        "title": "Ekri yon plan biznis",
+        "text": "Aprann kijan pou kreye yon plan biznis ki dekri objektif ak estrateji ou yo.",
+        "linkText": "Aprann plis"
       }
     ]
   }

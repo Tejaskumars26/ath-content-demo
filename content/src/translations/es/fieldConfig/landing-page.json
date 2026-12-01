@@ -46,6 +46,13 @@
         "title": "Obtén una licencia comercial comercial",
         "text": "Infórmese sobre las licencias y permisos que pueda necesitar para operar su negocio.",
         "linkText": "Más información"
+      },
+      {
+        "id": "business-plan",
+        "href": "/learn/business-plan",
+        "title": "Redactar un plan de negocios",
+        "text": "Aprende a crear un plan de negocios que defina tus objetivos y estrategias.",
+        "linkText": "Más información"
       }
     ]
   }
