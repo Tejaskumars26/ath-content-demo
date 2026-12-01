@@ -25,41 +25,6 @@
         "title": "Understand your requirements",
         "text": "Learn which registrations, permits, and filings may apply to your type of business.",
         "linkText": "Learn more"
-      },
-      {
-        "id": "taxes",
-        "href": "/learn/taxes",
-        "title": "Learn about taxes",
-        "text": "Understand the taxes that apply to your business and how to file them.",
-        "linkText": "Learn more"
-      },
-      {
-        "id": "resources",
-        "href": "/resources",
-        "title": "Access resources",
-        "text": "Find tools, templates, and guides to help you start and grow your business.",
-        "linkText": "See all resources"
-      },
-      {
-        "id": "business-licenses",
-        "href": "/learn/business-licenses",
-        "title": "Get a business license",
-        "text": "Learn about the licenses and permits you may need to operate your business.",
-        "linkText": "Learn more"
-      },
-      {
-        "id": "business-plan",
-        "href": "/learn/business-plan",
-        "title": "Write a business plan",
-        "text": "Learn how to create a business plan that outlines your goals and strategies.",
-        "linkText": "Learn more"
-      },
-      {
-        "id": "business-idea",
-        "href": "/learn/business-idea",
-        "title": "Validate your business idea",
-        "text": "Learn how to test your business idea and determine if it has potential.",
-        "linkText": "Learn more"
       }
     ]
   }
