@@ -39,6 +39,13 @@
         "title": "Access resources",
         "text": "Find tools, templates, and guides to help you start and grow your business.",
         "linkText": "See all resources"
+      },
+      {
+        "id": "business-licenses",
+        "href": "/learn/business-licenses",
+        "title": "Get a business license",
+        "text": "Learn about the licenses and permits you may need to operate your business.",
+        "linkText": "Learn more"
       }
     ]
   }
