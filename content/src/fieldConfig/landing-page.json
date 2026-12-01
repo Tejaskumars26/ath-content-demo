@@ -53,6 +53,13 @@
         "title": "Write a business plan",
         "text": "Learn how to create a business plan that outlines your goals and strategies.",
         "linkText": "Learn more"
+      },
+      {
+        "id": "business-idea",
+        "href": "/learn/business-idea",
+        "title": "Validate your business idea",
+        "text": "Learn how to test your business idea and determine if it has potential.",
+        "linkText": "Learn more"
       }
     ]
   }
