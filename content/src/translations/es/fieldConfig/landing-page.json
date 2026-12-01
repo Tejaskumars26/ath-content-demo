@@ -53,6 +53,13 @@
         "title": "Redactar un plan de negocios",
         "text": "Aprende a crear un plan de negocios que defina tus objetivos y estrategias.",
         "linkText": "Más información"
+      },
+      {
+        "id": "business-idea",
+        "href": "/learn/business-idea",
+        "title": "Valida tu idea de negocio negocio",
+        "text": "Aprende a poner a prueba tu idea de negocio y a determinar si tiene potencial.",
+        "linkText": "Más información"
       }
     ]
   }

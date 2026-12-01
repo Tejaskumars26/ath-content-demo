@@ -53,6 +53,13 @@
         "title": "寫個商業計劃",
         "text": "學習點樣制定一個概述你目標同策略嘅商業計劃。",
         "linkText": "學多啲"
+      },
+      {
+        "id": "business-idea",
+        "href": "/learn/business-idea",
+        "title": "驗證你嘅商業想法",
+        "text": "學習點樣測試你嘅商業想法，同埋確定佢有冇潛力。",
+        "linkText": "學多啲"
       }
     ]
   }

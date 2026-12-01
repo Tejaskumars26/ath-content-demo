@@ -53,6 +53,13 @@
         "title": "Elabore um plano de negócios",
         "text": "Aprenda como criar um plano de negócios que descreva suas metas e estratégias.",
         "linkText": "Saber mais"
+      },
+      {
+        "id": "business-idea",
+        "href": "/learn/business-idea",
+        "title": "Valide sua ideia de negócio.",
+        "text": "Aprenda como testar sua ideia de negócio e determinar se ela tem potencial.",
+        "linkText": "Saber mais"
       }
     ]
   }

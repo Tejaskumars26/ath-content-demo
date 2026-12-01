@@ -53,6 +53,13 @@
         "title": "撰写商业计划书",
         "text": "学习如何制定一份概述您的目标和策略的商业计划。",
         "linkText": "了解更多"
+      },
+      {
+        "id": "business-idea",
+        "href": "/learn/business-idea",
+        "title": "验证你的商业想法",
+        "text": "学习如何测试你的商业想法，并确定它是否具有潜力。",
+        "linkText": "了解更多"
       }
     ]
   }

@@ -53,6 +53,13 @@
         "title": "Ekri yon plan biznis",
         "text": "Aprann kijan pou kreye yon plan biznis ki dekri objektif ak estrateji ou yo.",
         "linkText": "Aprann plis"
+      },
+      {
+        "id": "business-idea",
+        "href": "/learn/business-idea",
+        "title": "Valide lide biznis ou an",
+        "text": "Aprann kijan pou teste lide biznis ou epi detèmine si li gen potansyèl.",
+        "linkText": "Aprann plis"
       }
     ]
   }
