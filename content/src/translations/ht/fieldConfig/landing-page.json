@@ -39,6 +39,13 @@
         "title": "Aksè resous yo",
         "text": "Jwenn zouti, modèl, ak gid pou ede w kòmanse epi devlope biznis ou.",
         "linkText": "Gade tout resous yo"
+      },
+      {
+        "id": "business-licenses",
+        "href": "/learn/business-licenses",
+        "title": "Jwenn yon lisans biznis",
+        "text": "Aprann plis sou lisans ak pèmi ou ka bezwen pou opere biznis ou.",
+        "linkText": "Aprann plis"
       }
     ]
   }
