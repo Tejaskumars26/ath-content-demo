@@ -25,41 +25,6 @@
         "title": "了解您的需求",
         "text": "了解哪些注册、许可证和备案文件可能适用于您的企业类型。",
         "linkText": "了解更多"
-      },
-      {
-        "id": "taxes",
-        "href": "/learn/taxes",
-        "title": "了解税收",
-        "text": "了解适用于您企业的税种以及如何申报。",
-        "linkText": "了解更多"
-      },
-      {
-        "id": "resources",
-        "href": "/resources",
-        "title": "获取资源",
-        "text": "查找工具、模板和指南，帮助您创业和发展业务。",
-        "linkText": "查看所有资源"
-      },
-      {
-        "id": "business-licenses",
-        "href": "/learn/business-licenses",
-        "title": "取得营业执照",
-        "text": "了解您经营业务可能需要的执照和许可证。",
-        "linkText": "了解更多"
-      },
-      {
-        "id": "business-plan",
-        "href": "/learn/business-plan",
-        "title": "撰写商业计划书",
-        "text": "学习如何制定一份概述您的目标和策略的商业计划。",
-        "linkText": "了解更多"
-      },
-      {
-        "id": "business-idea",
-        "href": "/learn/business-idea",
-        "title": "验证你的商业想法",
-        "text": "学习如何测试你的商业想法，并确定它是否具有潜力。",
-        "linkText": "了解更多"
       }
     ]
   }

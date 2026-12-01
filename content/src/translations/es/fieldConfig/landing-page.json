@@ -25,41 +25,6 @@
         "title": "Comprenda sus necesidades",
         "text": "Infórmese sobre qué registros, permisos y trámites pueden aplicarse a su tipo de negocio.",
         "linkText": "Más información"
-      },
-      {
-        "id": "taxes",
-        "href": "/learn/taxes",
-        "title": "Infórmese sobre los impuestos impuestos",
-        "text": "Comprenda los impuestos que se aplican a su negocio y cómo presentarlos.",
-        "linkText": "Más información"
-      },
-      {
-        "id": "resources",
-        "href": "/resources",
-        "title": "Recursos de acceso acceso",
-        "text": "Encuentra herramientas, plantillas y guías que te ayudarán a iniciar y hacer crecer tu negocio.",
-        "linkText": "Ver todos los recursos"
-      },
-      {
-        "id": "business-licenses",
-        "href": "/learn/business-licenses",
-        "title": "Obtén una licencia comercial comercial",
-        "text": "Infórmese sobre las licencias y permisos que pueda necesitar para operar su negocio.",
-        "linkText": "Más información"
-      },
-      {
-        "id": "business-plan",
-        "href": "/learn/business-plan",
-        "title": "Redactar un plan de negocios",
-        "text": "Aprende a crear un plan de negocios que defina tus objetivos y estrategias.",
-        "linkText": "Más información"
-      },
-      {
-        "id": "business-idea",
-        "href": "/learn/business-idea",
-        "title": "Valida tu idea de negocio negocio",
-        "text": "Aprende a poner a prueba tu idea de negocio y a determinar si tiene potencial.",
-        "linkText": "Más información"
       }
     ]
   }

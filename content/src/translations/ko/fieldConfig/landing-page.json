@@ -25,41 +25,6 @@
         "title": "귀하의 요구사항을 이해합니다",
         "text": "귀하의 사업 유형에 따라 어떤 등록, 허가 및 서류 제출이 필요한지 알아보십시오.",
         "linkText": "더 알아보기"
-      },
-      {
-        "id": "taxes",
-        "href": "/learn/taxes",
-        "title": "세금에 대해 알아보세요",
-        "text": "사업에 적용되는 세금과 신고 방법을 이해하십시오.",
-        "linkText": "더 알아보기"
-      },
-      {
-        "id": "resources",
-        "href": "/resources",
-        "title": "접근 리소스",
-        "text": "사업을 시작하고 성장시키는 데 도움이 되는 도구, 템플릿 및 가이드를 찾아보세요.",
-        "linkText": "모든 자료 보기"
-      },
-      {
-        "id": "business-licenses",
-        "href": "/learn/business-licenses",
-        "title": "사업자 등록증을 받으세요",
-        "text": "사업 운영에 필요한 면허 및 허가증에 대해 알아보세요.",
-        "linkText": "더 알아보기"
-      },
-      {
-        "id": "business-plan",
-        "href": "/learn/business-plan",
-        "title": "사업 계획서를 작성하세요",
-        "text": "목표와 전략을 명확히 제시하는 사업 계획서를 작성하는 방법을 알아보세요.",
-        "linkText": "더 알아보기"
-      },
-      {
-        "id": "business-idea",
-        "href": "/learn/business-idea",
-        "title": "사업 아이디어를 검증하세요",
-        "text": "사업 아이디어를 검증하고 성공 가능성을 판단하는 방법을 알아보세요.",
-        "linkText": "더 알아보기"
       }
     ]
   }

@@ -25,41 +25,6 @@
         "title": "明白你嘅要求",
         "text": "瞭解邊啲註冊、許可證同埋申請可能適用於你嘅業務類型。",
         "linkText": "學多啲"
-      },
-      {
-        "id": "taxes",
-        "href": "/learn/taxes",
-        "title": "了解稅務",
-        "text": "瞭解適用於你嘅商家嘅稅項同埋點樣申報。",
-        "linkText": "學多啲"
-      },
-      {
-        "id": "resources",
-        "href": "/resources",
-        "title": "存取資源",
-        "text": "搵啲工具、範本同指南嚟幫你開始同埋發展你嘅生意。",
-        "linkText": "睇晒所有資源"
-      },
-      {
-        "id": "business-licenses",
-        "href": "/learn/business-licenses",
-        "title": "攞個商業牌照",
-        "text": "瞭解你經營生意可能需要嘅牌照同許可證。",
-        "linkText": "學多啲"
-      },
-      {
-        "id": "business-plan",
-        "href": "/learn/business-plan",
-        "title": "寫個商業計劃",
-        "text": "學習點樣制定一個概述你目標同策略嘅商業計劃。",
-        "linkText": "學多啲"
-      },
-      {
-        "id": "business-idea",
-        "href": "/learn/business-idea",
-        "title": "驗證你嘅商業想法",
-        "text": "學習點樣測試你嘅商業想法，同埋確定佢有冇潛力。",
-        "linkText": "學多啲"
       }
     ]
   }
