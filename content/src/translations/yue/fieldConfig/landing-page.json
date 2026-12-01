@@ -39,6 +39,13 @@
         "title": "存取資源",
         "text": "搵啲工具、範本同指南嚟幫你開始同埋發展你嘅生意。",
         "linkText": "睇晒所有資源"
+      },
+      {
+        "id": "business-licenses",
+        "href": "/learn/business-licenses",
+        "title": "攞個商業牌照",
+        "text": "瞭解你經營生意可能需要嘅牌照同許可證。",
+        "linkText": "學多啲"
       }
     ]
   }
