@@ -39,6 +39,13 @@
         "title": "접근 리소스",
         "text": "사업을 시작하고 성장시키는 데 도움이 되는 도구, 템플릿 및 가이드를 찾아보세요.",
         "linkText": "모든 자료 보기"
+      },
+      {
+        "id": "business-licenses",
+        "href": "/learn/business-licenses",
+        "title": "사업자 등록증을 받으세요",
+        "text": "사업 운영에 필요한 면허 및 허가증에 대해 알아보세요.",
+        "linkText": "더 알아보기"
       }
     ]
   }

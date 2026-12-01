@@ -39,6 +39,13 @@
         "title": "获取资源",
         "text": "查找工具、模板和指南，帮助您创业和发展业务。",
         "linkText": "查看所有资源"
+      },
+      {
+        "id": "business-licenses",
+        "href": "/learn/business-licenses",
+        "title": "取得营业执照",
+        "text": "了解您经营业务可能需要的执照和许可证。",
+        "linkText": "了解更多"
       }
     ]
   }
