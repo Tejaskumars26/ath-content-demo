@@ -39,6 +39,13 @@
         "title": "Acesse os recursos",
         "text": "Encontre ferramentas, modelos e guias para ajudar você a iniciar e expandir seu negócio.",
         "linkText": "Veja todos os recursos"
+      },
+      {
+        "id": "business-plan",
+        "href": "/learn/business-plan",
+        "title": "Elabore um plano de negócios",
+        "text": "Aprenda como escrever um plano de negócios e por que ele é importante para sua empresa.",
+        "linkText": "Saber mais"
       }
     ]
   }

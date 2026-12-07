@@ -39,6 +39,13 @@
         "title": "Aksè resous yo",
         "text": "Jwenn zouti, modèl, ak gid pou ede w kòmanse epi devlope biznis ou.",
         "linkText": "Gade tout resous yo"
+      },
+      {
+        "id": "business-plan",
+        "href": "/learn/business-plan",
+        "title": "Ekri yon plan biznis",
+        "text": "Aprann kijan pou ekri yon plan biznis epi poukisa li enpòtan pou biznis ou.",
+        "linkText": "Aprann plis"
       }
     ]
   }
