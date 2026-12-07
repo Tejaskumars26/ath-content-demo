@@ -4,7 +4,7 @@ displayName: main-street-improvement-grant
 urlSlug: main-street-improvement-grant
 id: main-street-improvement-grant
 sidebarCardBodyText: 資助修復同改善市中心商業區嘅店面。
-summaryDescriptionMd: The Main Street Improvement Grant helps small businesses repair and improve their storefronts. See the [program guidelines](https://www.example.gov/guidelines) before you apply.
+summaryDescriptionMd: 主街改善資助幫助小型企業修復同改善佢哋嘅店面。喺你申請之前，請睇吓[計劃指引](https://www.example.gov/guidelines)。
 fundingType: grant
 programFrequency: annual
 status: open

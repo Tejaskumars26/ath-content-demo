@@ -4,7 +4,7 @@ displayName: clean-energy-equipment-loan
 urlSlug: clean-energy-equipment-loan
 id: clean-energy-equipment-loan
 sidebarCardBodyText: قروض بفائدة منخفضة للشركات التي تقوم بتركيب معدات موفرة للطاقة.
-summaryDescriptionMd: يقدم هذا البرنامج قروضًا منخفضة الفائدة للشركات التي تستبدل المعدات القديمة بأنظمة موفرة للطاقة.
+summaryDescriptionMd: يقدم هذا البرنامج قروضًا منخفضة الفائدة للشركات التي تستبدل المعدات القديمة بأنظمة **موفرة للطاقة**.
 fundingType: loan
 programFrequency: ongoing
 status: rolling application

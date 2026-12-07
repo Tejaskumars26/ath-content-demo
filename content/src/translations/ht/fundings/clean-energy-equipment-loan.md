@@ -4,7 +4,7 @@ displayName: clean-energy-equipment-loan
 urlSlug: clean-energy-equipment-loan
 id: clean-energy-equipment-loan
 sidebarCardBodyText: Prè ak enterè ki ba pou biznis ki enstale ekipman ki ekonomize enèji.
-summaryDescriptionMd: Pwogram sa a ofri prè ak enterè ki ba pou biznis ki ranplase ansyen ekipman yo ak sistèm ki pa konsome anpil enèji.
+summaryDescriptionMd: Pwogram sa a ofri prè ak enterè ki ba pou biznis ki ranplase ansyen ekipman yo ak sistèm **ki pa konsome anpil enèji**.
 fundingType: loan
 programFrequency: ongoing
 status: rolling application
