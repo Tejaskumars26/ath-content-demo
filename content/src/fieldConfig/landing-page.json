@@ -39,6 +39,13 @@
         "title": "Access resources",
         "text": "Find tools, templates, and guides to help you start and grow your business.",
         "linkText": "See all resources"
+      },
+      {
+        "id": "business-plan",
+        "href": "/learn/business-plan",
+        "title": "Write a business plan",
+        "text": "Learn how to write a business plan and why it’s important for your business.",
+        "linkText": "Learn more"
       }
     ]
   }
