@@ -1,17 +1,17 @@
 ---
-name: Apprenticeship Hiring Tax Credit
+name: 學徒聘用稅抵免額
 displayName: apprenticeship-hiring-tax-credit
 urlSlug: apprenticeship-hiring-tax-credit
 id: apprenticeship-hiring-tax-credit
-sidebarCardBodyText: A tax credit for employers who hire and train apprentices in registered programs.
-summaryDescriptionMd: Employers can receive a tax credit for each apprentice they hire through a registered apprenticeship program.
+sidebarCardBodyText: 針對喺註冊計劃入面請同培訓學徒嘅僱主嘅稅務抵免額。
+summaryDescriptionMd: 僱主可以透過註冊學徒計劃，為每個請嘅學徒獲得稅務抵免額。
 fundingType: tax credit
 programFrequency: annual
 status: first come, first served
 agency:
   - labor-department
-agencyContact: "Workforce programs: (555) 010-0300, apprenticeships@example.gov"
-callToActionText: Check eligibility
+agencyContact: "勞動力計劃：（555）010-0300，學徒訓練 @ 例子。政府"
+callToActionText: 檢查資格
 callToActionLink: https://www.example.gov/apprenticeship-credit
 dueDate: "2026-12-31"
 county:

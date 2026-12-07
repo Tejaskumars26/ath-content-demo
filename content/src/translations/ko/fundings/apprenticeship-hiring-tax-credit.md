@@ -1,17 +1,17 @@
 ---
-name: Apprenticeship Hiring Tax Credit
+name: 견습생 채용 세액 공제
 displayName: apprenticeship-hiring-tax-credit
 urlSlug: apprenticeship-hiring-tax-credit
 id: apprenticeship-hiring-tax-credit
-sidebarCardBodyText: A tax credit for employers who hire and train apprentices in registered programs.
-summaryDescriptionMd: Employers can receive a tax credit for each apprentice they hire through a registered apprenticeship program.
+sidebarCardBodyText: 등록된 프로그램에 따라 견습생을 고용하고 훈련시키는 고용주에게 제공되는 세액 공제.
+summaryDescriptionMd: 고용주는 등록된 견습 프로그램N을 통해 고용한 견습생 한 명당 세액 공제를 받을 수 있습니다.
 fundingType: tax credit
 programFrequency: annual
 status: first come, first served
 agency:
   - labor-department
-agencyContact: "Workforce programs: (555) 010-0300, apprenticeships@example.gov"
-callToActionText: Check eligibility
+agencyContact: "인력 개발 프로그램: (555) 010-0300, apprenticeships@example.gov"
+callToActionText: 자격 요건을 확인하세요
 callToActionLink: https://www.example.gov/apprenticeship-credit
 dueDate: "2026-12-31"
 county:

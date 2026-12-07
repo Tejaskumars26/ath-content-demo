@@ -1,17 +1,17 @@
 ---
-name: Clean Energy Equipment Loan
+name: قرض معدات الطاقة النظيفة
 displayName: clean-energy-equipment-loan
 urlSlug: clean-energy-equipment-loan
 id: clean-energy-equipment-loan
-sidebarCardBodyText: Low-interest loans for businesses that install energy-saving equipment.
-summaryDescriptionMd: This program offers low-interest loans to businesses that replace old equipment with **energy-efficient** systems.
+sidebarCardBodyText: قروض بفائدة منخفضة للشركات التي تقوم بتركيب معدات موفرة للطاقة.
+summaryDescriptionMd: يقدم هذا البرنامج قروضًا منخفضة الفائدة للشركات التي تستبدل المعدات القديمة بأنظمة موفرة للطاقة.
 fundingType: loan
 programFrequency: ongoing
 status: rolling application
 agency:
   - energy-office
-agencyContact: "Clean energy desk: (555) 010-0200, cleanenergy@example.gov"
-callToActionText: Start your application
+agencyContact: "مكتب الطاقة النظيفة: (555) 010-0200، cleanenergy@example.gov"
+callToActionText: ابدأ بتقديم طلبك
 callToActionLink: https://www.example.gov/apply/clean-energy
 dueDate: ""
 county:
@@ -30,7 +30,7 @@ publishStageArchive: ""
 2. اختر المعدات المؤهلة من القائمة المعتمدة
 3. قم بتقديم طلب القرض الخاص بك مع تقرير التقييم
 
-:::largeCallout{ showHeader="true" headerText="Loan terms" calloutType="quickReference" amountIconText="$25,000 to $500,000" filingTypeIconText="" frequencyIconText="" phoneIconText="" phoneIconLabel="" emailIconText="" }
+:::largeCallout{ showHeader="true" headerText="شروط القرض" calloutType="quickReference" amountIconText="من 25000 دولار إلى 500000 دولار" filingTypeIconText="" frequencyIconText="" phoneIconText="" phoneIconLabel="" emailIconText="" }
 
 قروض تتراوح قيمتها من 25000 دولار إلى 500000 دولار بمدة تصل إلى عشر سنوات وبسعر فائدة ثابت.
 

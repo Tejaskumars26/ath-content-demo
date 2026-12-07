@@ -1,17 +1,17 @@
 ---
-name: Main Street Improvement Grant
+name: Sibvansyon pou amelyorasyon lari prensipal la
 displayName: main-street-improvement-grant
 urlSlug: main-street-improvement-grant
 id: main-street-improvement-grant
-sidebarCardBodyText: Grants to repair and improve storefronts in downtown business districts.
-summaryDescriptionMd: The Main Street Improvement Grant helps small businesses repair and improve their storefronts. See the [program guidelines](https://www.example.gov/guidelines) before you apply.
+sidebarCardBodyText: Sibvansyon pou repare ak amelyore vitrin magazen nan katye biznis nan sant vil la.
+summaryDescriptionMd: Sibvansyon pou Amelyorasyon Ri Prensipal la ede ti biznis yo repare epi amelyore vitrin magazen yo. Gade [gid pwogram nan](https://www.example.gov/guidelines) anvan ou aplike.
 fundingType: grant
 programFrequency: annual
 status: open
 agency:
   - economic-development
-agencyContact: "Program team: (555) 010-0100, mainstreet@example.gov"
-callToActionText: Apply online
+agencyContact: "Ekip pwogram nan: (555) 010-0100, mainstreet@example.gov"
+callToActionText: Aplike sou entènèt
 callToActionLink: https://www.example.gov/apply/main-street
 dueDate: ""
 county:
@@ -30,7 +30,7 @@ Biznis ou a dwe sitiye nan yon distri sant vil ki deziyen epi li dwe gen mwens p
 * Amelyorasyon yo vizib depi nan lari a
 * Travay la poko kòmanse anvan yo apwouve aplikasyon w lan
 
-:::largeCallout{ showHeader="true" headerText="Benefits" calloutType="conditional" amountIconText="Up to $20,000" filingTypeIconText="" frequencyIconText="" phoneIconText="" phoneIconLabel="" emailIconText="" }
+:::largeCallout{ showHeader="true" headerText="Benefis" calloutType="conditional" amountIconText="Jiska $20,000" filingTypeIconText="" frequencyIconText="" phoneIconText="" phoneIconLabel="" emailIconText="" }
 
 Sibvansyon ki rive jiska $20,000 pou kouvri nouvo siy, ekleraj, fenèt, pòt, ak penti deyò.
 

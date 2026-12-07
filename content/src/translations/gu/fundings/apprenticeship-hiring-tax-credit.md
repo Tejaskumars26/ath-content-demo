@@ -1,17 +1,17 @@
 ---
-name: Apprenticeship Hiring Tax Credit
+name: એપ્રેન્ટિસશીપ હાયરિંગ ટેક્સ ક્રેડિટ
 displayName: apprenticeship-hiring-tax-credit
 urlSlug: apprenticeship-hiring-tax-credit
 id: apprenticeship-hiring-tax-credit
-sidebarCardBodyText: A tax credit for employers who hire and train apprentices in registered programs.
-summaryDescriptionMd: Employers can receive a tax credit for each apprentice they hire through a registered apprenticeship program.
+sidebarCardBodyText: રજિસ્ટર્ડ પ્રોગ્રામ્સમાં એપ્રેન્ટિસને રાખનારા અને તાલીમ આપનારા નોકરીદાતાઓ માટે ટેક્સ ક્રેડિટ.
+summaryDescriptionMd: નોકરીદાતાઓ રજિસ્ટર્ડ એપ્રેન્ટિસશીપ પ્રોગ્રામ દ્વારા ભાડે રાખેલા દરેક એપ્રેન્ટિસ માટે ટેક્સ ક્રેડિટ મેળવી શકે છે.
 fundingType: tax credit
 programFrequency: annual
 status: first come, first served
 agency:
   - labor-department
-agencyContact: "Workforce programs: (555) 010-0300, apprenticeships@example.gov"
-callToActionText: Check eligibility
+agencyContact: "કાર્યબળ કાર્યક્રમો: (555) 010-0300, apprenticeships@example.gov"
+callToActionText: પાત્રતા તપાસો
 callToActionLink: https://www.example.gov/apprenticeship-credit
 dueDate: "2026-12-31"
 county:

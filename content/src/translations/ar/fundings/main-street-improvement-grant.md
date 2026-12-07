@@ -1,17 +1,17 @@
 ---
-name: Main Street Improvement Grant
+name: منحة تحسين الشارع الرئيسي
 displayName: main-street-improvement-grant
 urlSlug: main-street-improvement-grant
 id: main-street-improvement-grant
-sidebarCardBodyText: Grants to repair and improve storefronts in downtown business districts.
-summaryDescriptionMd: The Main Street Improvement Grant helps small businesses repair and improve their storefronts. See the [program guidelines](https://www.example.gov/guidelines) before you apply.
+sidebarCardBodyText: منح لإصلاح وتحسين واجهات المحلات التجارية في المناطق التجارية بوسط المدينة.
+summaryDescriptionMd: تساعد منحة تحسين الشارع الرئيسي الشركات الصغيرة على إصلاح وتحسين واجهات متاجرها. اطلع على [إرشادات البرنامج](https://www.example.gov/guidelines) قبل التقديم.
 fundingType: grant
 programFrequency: annual
 status: open
 agency:
   - economic-development
-agencyContact: "Program team: (555) 010-0100, mainstreet@example.gov"
-callToActionText: Apply online
+agencyContact: "فريق البرنامج: (555) 010-0100، mainstreet@example.gov"
+callToActionText: قدم طلبك عبر الإنترنت
 callToActionLink: https://www.example.gov/apply/main-street
 dueDate: ""
 county:
@@ -30,7 +30,7 @@ publishStageArchive: ""
 * التحسينات واضحة للعيان من الشارع
 * لن يبدأ العمل قبل الموافقة على طلبك.
 
-:::largeCallout{ showHeader="true" headerText="Benefits" calloutType="conditional" amountIconText="Up to $20,000" filingTypeIconText="" frequencyIconText="" phoneIconText="" phoneIconLabel="" emailIconText="" }
+:::largeCallout{ showHeader="true" headerText="فوائد" calloutType="conditional" amountIconText="يصل إلى 20,000 دولار" filingTypeIconText="" frequencyIconText="" phoneIconText="" phoneIconLabel="" emailIconText="" }
 
 منح تصل إلى 20 ألف دولار لتغطية تكاليف اللافتات الجديدة والإضاءة والنوافذ والأبواب والطلاء الخارجي.
 

@@ -1,17 +1,17 @@
 ---
-name: Main Street Improvement Grant
+name: Subvenção para Melhoria da Rua Principal
 displayName: main-street-improvement-grant
 urlSlug: main-street-improvement-grant
 id: main-street-improvement-grant
-sidebarCardBodyText: Grants to repair and improve storefronts in downtown business districts.
-summaryDescriptionMd: The Main Street Improvement Grant helps small businesses repair and improve their storefronts. See the [program guidelines](https://www.example.gov/guidelines) before you apply.
+sidebarCardBodyText: Subvenções para reparar e melhorar as fachadas das lojas nos centros comerciais.
+summaryDescriptionMd: O programa Main Street Improvement Grant ajuda pequenas empresas a reparar e melhorar as fachadas de suas lojas. Consulte as [diretrizes do programa](https://www.example.gov/guidelines) antes de se inscrever.
 fundingType: grant
 programFrequency: annual
 status: open
 agency:
   - economic-development
-agencyContact: "Program team: (555) 010-0100, mainstreet@example.gov"
-callToActionText: Apply online
+agencyContact: "Equipe do programa: (555) 010-0100, mainstreet@example.gov"
+callToActionText: Candidate-se online
 callToActionLink: https://www.example.gov/apply/main-street
 dueDate: ""
 county:
@@ -30,7 +30,7 @@ Seu negócio deve estar localizado em um distrito central designado e ter menos 
 * As melhorias são visíveis da rua.
 * O trabalho não terá começado antes da aprovação da sua candidatura.
 
-:::largeCallout{ showHeader="true" headerText="Benefits" calloutType="conditional" amountIconText="Up to $20,000" filingTypeIconText="" frequencyIconText="" phoneIconText="" phoneIconLabel="" emailIconText="" }
+:::largeCallout{ showHeader="true" headerText="Benefícios" calloutType="conditional" amountIconText="Até US$ 20.000" filingTypeIconText="" frequencyIconText="" phoneIconText="" phoneIconLabel="" emailIconText="" }
 
 Subvenções de até 20.000 dólares para cobrir novas placas, iluminação, janelas, portas e pintura exterior.
 
