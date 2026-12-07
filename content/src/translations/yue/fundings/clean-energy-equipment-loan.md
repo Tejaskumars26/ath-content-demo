@@ -1,17 +1,17 @@
 ---
-name: Clean Energy Equipment Loan
+name: 清潔能源設備貸款
 displayName: clean-energy-equipment-loan
 urlSlug: clean-energy-equipment-loan
 id: clean-energy-equipment-loan
-sidebarCardBodyText: Low-interest loans for businesses that install energy-saving equipment.
-summaryDescriptionMd: This program offers low-interest loans to businesses that replace old equipment with **energy-efficient** systems.
+sidebarCardBodyText: 低息貸款畀安裝節能設備嘅企業。
+summaryDescriptionMd: 呢個計劃會為用 **節能** 系統取代舊設備嘅企業提供低息貸款。
 fundingType: loan
 programFrequency: ongoing
 status: rolling application
 agency:
   - energy-office
-agencyContact: "Clean energy desk: (555) 010-0200, cleanenergy@example.gov"
-callToActionText: Start your application
+agencyContact: "清潔能源檯：（555）010-0200，清潔能源 @ 例子。政府"
+callToActionText: 開始你嘅申請
 callToActionLink: https://www.example.gov/apply/clean-energy
 dueDate: ""
 county:
@@ -30,7 +30,7 @@ publishStageArchive: ""
 2. 喺核准清單入面揀合格嘅設備
 3. 同評估報告一齊提交你嘅貸款申請
 
-:::largeCallout{ showHeader="true" headerText="Loan terms" calloutType="quickReference" amountIconText="$25,000 to $500,000" filingTypeIconText="" frequencyIconText="" phoneIconText="" phoneIconLabel="" emailIconText="" }
+:::largeCallout{ showHeader="true" headerText="貸款條款" calloutType="quickReference" amountIconText="25，000至50萬美元" filingTypeIconText="" frequencyIconText="" phoneIconText="" phoneIconLabel="" emailIconText="" }
 
 貸款由25，000美元至50萬美元，期限長達十年，利率固定。
 

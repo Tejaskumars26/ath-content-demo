@@ -1,17 +1,17 @@
 ---
-name: Apprenticeship Hiring Tax Credit
+name: الإعفاء الضريبي لتوظيف المتدربين
 displayName: apprenticeship-hiring-tax-credit
 urlSlug: apprenticeship-hiring-tax-credit
 id: apprenticeship-hiring-tax-credit
-sidebarCardBodyText: A tax credit for employers who hire and train apprentices in registered programs.
-summaryDescriptionMd: Employers can receive a tax credit for each apprentice they hire through a registered apprenticeship program.
+sidebarCardBodyText: إعفاء ضريبي لأصحاب العمل الذين يوظفون ويدربون المتدربين في البرامج المسجلة.
+summaryDescriptionMd: يمكن لأصحاب العمل الحصول على إعفاء ضريبي عن كل متدرب يقومون بتوظيفه من خلال برنامج تدريب مهني مسجل.
 fundingType: tax credit
 programFrequency: annual
 status: first come, first served
 agency:
   - labor-department
-agencyContact: "Workforce programs: (555) 010-0300, apprenticeships@example.gov"
-callToActionText: Check eligibility
+agencyContact: "برامج القوى العاملة: (555) 010-0300، apprenticeships@example.gov"
+callToActionText: تحقق من الأهلية
 callToActionLink: https://www.example.gov/apprenticeship-credit
 dueDate: "2026-12-31"
 county:

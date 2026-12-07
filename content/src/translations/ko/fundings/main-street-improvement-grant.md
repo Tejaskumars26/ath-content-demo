@@ -1,17 +1,17 @@
 ---
-name: Main Street Improvement Grant
+name: 메인 스트리트 개선 보조금
 displayName: main-street-improvement-grant
 urlSlug: main-street-improvement-grant
 id: main-street-improvement-grant
-sidebarCardBodyText: Grants to repair and improve storefronts in downtown business districts.
-summaryDescriptionMd: The Main Street Improvement Grant helps small businesses repair and improve their storefronts. See the [program guidelines](https://www.example.gov/guidelines) before you apply.
+sidebarCardBodyText: 도심 상업 지구의 상점 외관을 수리하고 개선하기 위한 보조금.
+summaryDescriptionMd: 메인 스트리트 개선 보조금은 소규모 사업체가 점포를 수리하고 개선하는 데 도움을 줍니다. 지원하기 전에 [프로그램 지침](https://www.example.gov/guidelines)을 참조하십시오.
 fundingType: grant
 programFrequency: annual
 status: open
 agency:
   - economic-development
-agencyContact: "Program team: (555) 010-0100, mainstreet@example.gov"
-callToActionText: Apply online
+agencyContact: "프로그램 팀: (555) 010-0100, mainstreet@example.gov"
+callToActionText: 온라인으로 지원하세요
 callToActionLink: https://www.example.gov/apply/main-street
 dueDate: ""
 county:
@@ -30,7 +30,7 @@ publishStageArchive: ""
 * 개선된 점들이 거리에서 확연히 드러납니다.
 * 신청서가 승인되기 전에는 작업이 시작되지 않습니다.
 
-:::largeCallout{ showHeader="true" headerText="Benefits" calloutType="conditional" amountIconText="Up to $20,000" filingTypeIconText="" frequencyIconText="" phoneIconText="" phoneIconLabel="" emailIconText="" }
+:::largeCallout{ showHeader="true" headerText="이익" calloutType="conditional" amountIconText="최대 2만 달러" filingTypeIconText="" frequencyIconText="" phoneIconText="" phoneIconLabel="" emailIconText="" }
 
 새로운 간판, 조명, 창문, 문 설치 및 외벽 도색 비용으로 최대 2만 달러까지 보조금을 지원합니다.
 

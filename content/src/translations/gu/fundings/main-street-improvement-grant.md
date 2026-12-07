@@ -1,17 +1,17 @@
 ---
-name: Main Street Improvement Grant
+name: મુખ્ય શેરી સુધારણા અનુદાન
 displayName: main-street-improvement-grant
 urlSlug: main-street-improvement-grant
 id: main-street-improvement-grant
-sidebarCardBodyText: Grants to repair and improve storefronts in downtown business districts.
-summaryDescriptionMd: The Main Street Improvement Grant helps small businesses repair and improve their storefronts. See the [program guidelines](https://www.example.gov/guidelines) before you apply.
+sidebarCardBodyText: શહેરના ડાઉનટાઉન બિઝનેસ ડિસ્ટ્રિક્ટ્સમાં સ્ટોરફ્રન્ટ્સના સમારકામ અને સુધારણા માટે અનુદાન.
+summaryDescriptionMd: મેઇન સ્ટ્રીટ ઇમ્પ્રૂવમેન્ટ ગ્રાન્ટ નાના વ્યવસાયોને તેમના સ્ટોરફ્રન્ટ્સનું સમારકામ અને સુધારો કરવામાં મદદ કરે છે. અરજી કરતા પહેલા [કાર્યક્રમ માર્ગદર્શિકા](https://www.example.gov/guidelines) જુઓ.
 fundingType: grant
 programFrequency: annual
 status: open
 agency:
   - economic-development
-agencyContact: "Program team: (555) 010-0100, mainstreet@example.gov"
-callToActionText: Apply online
+agencyContact: "કાર્યક્રમ ટીમ: (555) 010-0100, mainstreet@example.gov"
+callToActionText: ઓનલાઈન અરજી કરો
 callToActionLink: https://www.example.gov/apply/main-street
 dueDate: ""
 county:
@@ -30,7 +30,7 @@ publishStageArchive: ""
 * શેરીમાંથી સુધારાઓ દેખાય છે
 * તમારી અરજી મંજૂર થાય તે પહેલાં કામ શરૂ થયું નથી
 
-:::largeCallout{ showHeader="true" headerText="Benefits" calloutType="conditional" amountIconText="Up to $20,000" filingTypeIconText="" frequencyIconText="" phoneIconText="" phoneIconLabel="" emailIconText="" }
+:::largeCallout{ showHeader="true" headerText="ફાયદા" calloutType="conditional" amountIconText="$20,000 સુધી" filingTypeIconText="" frequencyIconText="" phoneIconText="" phoneIconLabel="" emailIconText="" }
 
 નવા ચિહ્નો, લાઇટિંગ, બારીઓ, દરવાજા અને બાહ્ય પેઇન્ટિંગને આવરી લેવા માટે $20,000 સુધીની ગ્રાન્ટ.
 
