@@ -39,6 +39,13 @@
         "title": "获取资源",
         "text": "查找工具、模板和指南，帮助您创业和发展业务。",
         "linkText": "查看所有资源"
+      },
+      {
+        "id": "business-plan",
+        "href": "/learn/business-plan",
+        "title": "撰写商业计划书",
+        "text": "学习如何撰写商业计划书以及它对您的业务为何如此重要。",
+        "linkText": "了解更多"
       }
     ]
   }

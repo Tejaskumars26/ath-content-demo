@@ -39,6 +39,13 @@
         "title": "Recursos de acceso acceso",
         "text": "Encuentra herramientas, plantillas y guías que te ayudarán a iniciar y hacer crecer tu negocio.",
         "linkText": "Ver todos los recursos"
+      },
+      {
+        "id": "business-plan",
+        "href": "/learn/business-plan",
+        "title": "Redactar un plan de negocios negocios",
+        "text": "Aprende cómo redactar un plan de negocios y por qué es importante para tu empresa.",
+        "linkText": "Más información"
       }
     ]
   }
