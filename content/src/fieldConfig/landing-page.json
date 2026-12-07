@@ -46,6 +46,13 @@
         "title": "Write a business plan",
         "text": "Learn how to write a business plan and why it’s important for your business.",
         "linkText": "Learn more"
+      },
+      {
+        "id": "business-licenses",
+        "href": "/learn/business-licenses",
+        "title": "Get business licenses and permits",
+        "text": "Learn which licenses and permits your business may need to operate legally.",
+        "linkText": "Learn more"
       }
     ]
   }
