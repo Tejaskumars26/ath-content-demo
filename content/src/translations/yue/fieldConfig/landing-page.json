@@ -46,6 +46,13 @@
         "title": "寫個商業計劃",
         "text": "學習點樣寫商業計劃，同埋點解呢個計劃對你嘅生意咁重要。",
         "linkText": "學多啲"
+      },
+      {
+        "id": "business-licenses",
+        "href": "/learn/business-licenses",
+        "title": "攞商業牌照同許可證",
+        "text": "瞭解你嘅商家可能需要邊啲牌照同許可證先可以合法經營。",
+        "linkText": "學多啲"
       }
     ]
   }

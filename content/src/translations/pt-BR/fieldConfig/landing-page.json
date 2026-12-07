@@ -46,6 +46,13 @@
         "title": "Elabore um plano de negócios",
         "text": "Aprenda como escrever um plano de negócios e por que ele é importante para sua empresa.",
         "linkText": "Saber mais"
+      },
+      {
+        "id": "business-licenses",
+        "href": "/learn/business-licenses",
+        "title": "Obtenha licenças e alvarás comerciais.",
+        "text": "Saiba quais licenças e autorizações sua empresa pode precisar para operar legalmente.",
+        "linkText": "Saber mais"
       }
     ]
   }

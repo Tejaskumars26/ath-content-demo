@@ -46,6 +46,13 @@
         "title": "Redactar un plan de negocios negocios",
         "text": "Aprende cómo redactar un plan de negocios y por qué es importante para tu empresa.",
         "linkText": "Más información"
+      },
+      {
+        "id": "business-licenses",
+        "href": "/learn/business-licenses",
+        "title": "Obtenga licencias y permisos comerciales.",
+        "text": "Infórmese sobre las licencias y permisos que su empresa puede necesitar para operar legalmente.",
+        "linkText": "Más información"
       }
     ]
   }
