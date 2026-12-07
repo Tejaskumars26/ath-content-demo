@@ -1,17 +1,17 @@
 ---
-name: Clean Energy Equipment Loan
+name: Empréstimo para Equipamentos de Energia Limpa
 displayName: clean-energy-equipment-loan
 urlSlug: clean-energy-equipment-loan
 id: clean-energy-equipment-loan
-sidebarCardBodyText: Low-interest loans for businesses that install energy-saving equipment.
-summaryDescriptionMd: This program offers low-interest loans to businesses that replace old equipment with **energy-efficient** systems.
+sidebarCardBodyText: Empréstimos com juros baixos para empresas que instalam equipamentos de economia de energia.
+summaryDescriptionMd: Este programa oferece empréstimos com juros baixos para empresas que substituem equipamentos antigos por sistemas **energéticos**.
 fundingType: loan
 programFrequency: ongoing
 status: rolling application
 agency:
   - energy-office
-agencyContact: "Clean energy desk: (555) 010-0200, cleanenergy@example.gov"
-callToActionText: Start your application
+agencyContact: "Mesa de energia limpa: (555) 010-0200, cleanenergy@example.gov"
+callToActionText: Inicie sua candidatura
 callToActionLink: https://www.example.gov/apply/clean-energy
 dueDate: ""
 county:
@@ -30,7 +30,7 @@ Empresas de qualquer porte podem se candidatar se planejarem instalar equipament
 2. Selecione os equipamentos elegíveis na lista aprovada.
 3. Envie seu pedido de empréstimo juntamente com o relatório de avaliação.
 
-:::largeCallout{ showHeader="true" headerText="Loan terms" calloutType="quickReference" amountIconText="$25,000 to $500,000" filingTypeIconText="" frequencyIconText="" phoneIconText="" phoneIconLabel="" emailIconText="" }
+:::largeCallout{ showHeader="true" headerText="Termos do empréstimo" calloutType="quickReference" amountIconText="De US$ 25.000 a US$ 500.000" filingTypeIconText="" frequencyIconText="" phoneIconText="" phoneIconLabel="" emailIconText="" }
 
 Empréstimos de US$ 25.000 a US$ 500.000 com prazos de até dez anos e taxa de juros fixa.
 

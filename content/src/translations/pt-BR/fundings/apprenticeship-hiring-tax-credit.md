@@ -1,17 +1,17 @@
 ---
-name: Apprenticeship Hiring Tax Credit
+name: Crédito fiscal para contratação de aprendizes
 displayName: apprenticeship-hiring-tax-credit
 urlSlug: apprenticeship-hiring-tax-credit
 id: apprenticeship-hiring-tax-credit
-sidebarCardBodyText: A tax credit for employers who hire and train apprentices in registered programs.
-summaryDescriptionMd: Employers can receive a tax credit for each apprentice they hire through a registered apprenticeship program.
+sidebarCardBodyText: Um crédito fiscal para empregadores que contratam e treinam aprendizes em programas registrados.
+summaryDescriptionMd: Os empregadores podem receber um crédito fiscal para cada aprendiz contratado por meio de um programa de aprendizagem registrado.
 fundingType: tax credit
 programFrequency: annual
 status: first come, first served
 agency:
   - labor-department
-agencyContact: "Workforce programs: (555) 010-0300, apprenticeships@example.gov"
-callToActionText: Check eligibility
+agencyContact: "Programas de capacitação profissional: (555) 010-0300, aprendizagens@example.gov"
+callToActionText: Verificar elegibilidade
 callToActionLink: https://www.example.gov/apprenticeship-credit
 dueDate: "2026-12-31"
 county:

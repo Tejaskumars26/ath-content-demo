@@ -1,17 +1,17 @@
 ---
-name: Main Street Improvement Grant
+name: 主街改善資助
 displayName: main-street-improvement-grant
 urlSlug: main-street-improvement-grant
 id: main-street-improvement-grant
-sidebarCardBodyText: Grants to repair and improve storefronts in downtown business districts.
+sidebarCardBodyText: 資助修復同改善市中心商業區嘅店面。
 summaryDescriptionMd: The Main Street Improvement Grant helps small businesses repair and improve their storefronts. See the [program guidelines](https://www.example.gov/guidelines) before you apply.
 fundingType: grant
 programFrequency: annual
 status: open
 agency:
   - economic-development
-agencyContact: "Program team: (555) 010-0100, mainstreet@example.gov"
-callToActionText: Apply online
+agencyContact: "計劃團隊：（555）010-0100，主街 @ 例子。政府"
+callToActionText: 喺網上申請
 callToActionLink: https://www.example.gov/apply/main-street
 dueDate: ""
 county:
@@ -30,7 +30,7 @@ publishStageArchive: ""
 * 喺街度可以睇到啲改善
 * 喺你嘅申請獲得批准之前，工作仲未開始
 
-:::largeCallout{ showHeader="true" headerText="Benefits" calloutType="conditional" amountIconText="Up to $20,000" filingTypeIconText="" frequencyIconText="" phoneIconText="" phoneIconLabel="" emailIconText="" }
+:::largeCallout{ showHeader="true" headerText="好處" calloutType="conditional" amountIconText="高達 $ 20，000" filingTypeIconText="" frequencyIconText="" phoneIconText="" phoneIconLabel="" emailIconText="" }
 
 資助高達 $ 20,000，用嚟支付新嘅招牌、燈光、窗戶、門同外牆油漆。
 

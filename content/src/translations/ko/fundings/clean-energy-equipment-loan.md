@@ -1,17 +1,17 @@
 ---
-name: Clean Energy Equipment Loan
+name: 청정에너지 장비 대출
 displayName: clean-energy-equipment-loan
 urlSlug: clean-energy-equipment-loan
 id: clean-energy-equipment-loan
-sidebarCardBodyText: Low-interest loans for businesses that install energy-saving equipment.
-summaryDescriptionMd: This program offers low-interest loans to businesses that replace old equipment with **energy-efficient** systems.
+sidebarCardBodyText: 에너지 절약 장비를 설치하는 기업을 위한 저금리 대출.
+summaryDescriptionMd: 이 프로그램은 오래된 장비를 **에너지 효율적인** 시스템으로 교체하는 기업에 저금리 대출을 제공합니다.
 fundingType: loan
 programFrequency: ongoing
 status: rolling application
 agency:
   - energy-office
-agencyContact: "Clean energy desk: (555) 010-0200, cleanenergy@example.gov"
-callToActionText: Start your application
+agencyContact: "청정에너지 담당 부서: (555) 010-0200, cleanenergy@example.gov"
+callToActionText: 지금 지원하세요
 callToActionLink: https://www.example.gov/apply/clean-energy
 dueDate: ""
 county:
@@ -30,7 +30,7 @@ publishStageArchive: ""
 2. 승인된 목록에서 적합한 장비를 선택하십시오.
 3. 평가 보고서와 함께 대출 신청서를 제출하십시오.
 
-:::largeCallout{ showHeader="true" headerText="Loan terms" calloutType="quickReference" amountIconText="$25,000 to $500,000" filingTypeIconText="" frequencyIconText="" phoneIconText="" phoneIconLabel="" emailIconText="" }
+:::largeCallout{ showHeader="true" headerText="대출 조건" calloutType="quickReference" amountIconText="2만 5천 달러에서 50만 달러" filingTypeIconText="" frequencyIconText="" phoneIconText="" phoneIconLabel="" emailIconText="" }
 
 25,000달러에서 500,000달러까지의 대출을 최대 10년 만기, 고정 금리로 이용할 수 있습니다.
 

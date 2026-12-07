@@ -1,17 +1,17 @@
 ---
-name: Main Street Improvement Grant
+name: 主街改善补助金
 displayName: main-street-improvement-grant
 urlSlug: main-street-improvement-grant
 id: main-street-improvement-grant
-sidebarCardBodyText: Grants to repair and improve storefronts in downtown business districts.
-summaryDescriptionMd: The Main Street Improvement Grant helps small businesses repair and improve their storefronts. See the [program guidelines](https://www.example.gov/guidelines) before you apply.
+sidebarCardBodyText: 为修缮和改善市中心商业区的店面提供补助金。
+summaryDescriptionMd: 主街改善补助金旨在帮助小型企业修缮和改善其店面。申请前请查看[项目指南](https://www.example.gov/guidelines)。
 fundingType: grant
 programFrequency: annual
 status: open
 agency:
   - economic-development
-agencyContact: "Program team: (555) 010-0100, mainstreet@example.gov"
-callToActionText: Apply online
+agencyContact: "项目团队：(555) 010-0100，mainstreet@example.gov"
+callToActionText: 在线申请
 callToActionLink: https://www.example.gov/apply/main-street
 dueDate: ""
 county:
@@ -30,7 +30,7 @@ publishStageArchive: ""
 * 从街上就能看到这些改进。
 * 在您的申请获得批准之前，工作尚未开始。
 
-:::largeCallout{ showHeader="true" headerText="Benefits" calloutType="conditional" amountIconText="Up to $20,000" filingTypeIconText="" frequencyIconText="" phoneIconText="" phoneIconLabel="" emailIconText="" }
+:::largeCallout{ showHeader="true" headerText="好处" calloutType="conditional" amountIconText="最高可达 20,000 美元" filingTypeIconText="" frequencyIconText="" phoneIconText="" phoneIconLabel="" emailIconText="" }
 
 最高可获得 20,000 美元的补助，用于支付新招牌、照明、窗户、门和外墙粉刷等费用。
 
