@@ -46,6 +46,13 @@
         "title": "撰写商业计划书",
         "text": "学习如何撰写商业计划书以及它对您的业务为何如此重要。",
         "linkText": "了解更多"
+      },
+      {
+        "id": "business-licenses",
+        "href": "/learn/business-licenses",
+        "title": "获取营业执照和许可证 许可",
+        "text": "了解您的企业合法经营可能需要哪些许可证和执照。",
+        "linkText": "了解更多"
       }
     ]
   }

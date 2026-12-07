@@ -46,6 +46,13 @@
         "title": "Ekri yon plan biznis",
         "text": "Aprann kijan pou ekri yon plan biznis epi poukisa li enpòtan pou biznis ou.",
         "linkText": "Aprann plis"
+      },
+      {
+        "id": "business-licenses",
+        "href": "/learn/business-licenses",
+        "title": "Jwenn lisans ak pèmi biznis",
+        "text": "Aprann ki lisans ak pèmi biznis ou a ka bezwen pou l fonksyone legalman.",
+        "linkText": "Aprann plis"
       }
     ]
   }
