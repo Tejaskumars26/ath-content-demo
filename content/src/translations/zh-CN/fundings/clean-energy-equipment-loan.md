@@ -4,7 +4,7 @@ displayName: clean-energy-equipment-loan
 urlSlug: clean-energy-equipment-loan
 id: clean-energy-equipment-loan
 sidebarCardBodyText: 为安装节能设备的企业提供低息贷款。
-summaryDescriptionMd: 该计划为用节能系统替换旧设备的企业提供低息贷款。
+summaryDescriptionMd: 该计划为用**节能**系统替换旧设备的企业提供低息贷款。
 fundingType: loan
 programFrequency: ongoing
 status: rolling application
