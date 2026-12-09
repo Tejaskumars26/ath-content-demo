@@ -60,7 +60,15 @@
         "title": "Gestionar las operaciones comerciales",
         "text": "Aprende a gestionar las operaciones de tu negocio, incluyendo la contratación de empleados y la gestión de las finanzas.",
         "linkText": "Más información"
+      },
+      {
+        "id": "business-growth",
+        "href": "/learn/business-growth",
+        "title": "Haz crecer tu negocio",
+        "text": "Aprende cómo hacer crecer tu negocio, incluyendo estrategias de marketing, ventas y servicio al cliente.",
+        "linkText": "Más información"
       }
+
     ]
   }
 }
