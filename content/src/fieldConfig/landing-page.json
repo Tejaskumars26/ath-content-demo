@@ -60,7 +60,15 @@
         "title": "Manage business operations",
         "text": "Learn how to manage your business operations, including hiring employees and managing finances.",
         "linkText": "Learn more"
+      },
+      {
+        "id": "business-growth",
+        "href": "/learn/business-growth",
+        "title": "Grow your business",
+        "text": "Learn how to grow your business, including marketing, sales, and customer service strategies.",
+        "linkText": "Learn more"
       }
+
     ]
   }
 }
