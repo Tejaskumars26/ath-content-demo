@@ -53,6 +53,13 @@
         "title": "Obtenga licencias y permisos comerciales.",
         "text": "Infórmese sobre las licencias y permisos que su empresa puede necesitar para operar legalmente.",
         "linkText": "Más información"
+      },
+      {
+        "id": "business-operations",
+        "href": "/learn/business-operations",
+        "title": "Gestionar las operaciones comerciales",
+        "text": "Aprende a gestionar las operaciones de tu negocio, incluyendo la contratación de empleados y la gestión de las finanzas.",
+        "linkText": "Más información"
       }
     ]
   }
