@@ -53,6 +53,13 @@
         "title": "Get business licenses and permits",
         "text": "Learn which licenses and permits your business may need to operate legally.",
         "linkText": "Learn more"
+      },
+      {
+        "id": "business-operations",
+        "href": "/learn/business-operations",
+        "title": "Manage business operations",
+        "text": "Learn how to manage your business operations, including hiring employees and managing finances.",
+        "linkText": "Learn more"
       }
     ]
   }
