@@ -1,0 +1,22 @@
+{
+  "navigation": {
+    "siteName": "Navigateur d'affaires",
+    "stateName": "État du New Jersey",
+    "demoBanner": "Prototype de démonstration — ceci n'est pas un site web officiel de l'État du New Jersey. Le contenu est un exemple de texte pour une démonstration de traduction.",
+    "skipToContent": "Passer au contenu principal",
+    "languageLabel": "Langue",
+    "menu": {
+      "home": "Maison",
+      "learn": "Structures d'entreprise",
+      "funding": "Programmes de financement"
+    },
+    "footer": {
+      "aboutTitle": "À propos de cette démo",
+      "aboutText": "Ce site explique comment le contenu des pages, stocké dans des fichiers JSON et Markdown, est traduit, relu par des personnes et réintégré dans le code.",
+      "helpTitle": "Besoin d'aide ?",
+      "helpText": "Dans un véritable portail, cette section listerait les options de contact pour les chefs d'entreprise.",
+      "copyright": "Site de démonstration à des fins d'évaluation uniquement."
+    },
+    "translationNotice": "Cette page est affichée en anglais car aucune traduction n'est encore disponible."
+  }
+}
