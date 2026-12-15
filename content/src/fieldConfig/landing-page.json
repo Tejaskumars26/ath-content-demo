@@ -67,6 +67,13 @@
         "title": "Grow your business",
         "text": "Learn how to grow your business, including marketing, sales, and customer service strategies.",
         "linkText": "Learn more"
+      },
+            {
+        "id": "hire-employees",
+        "href": "/funding",
+        "title": "Hire your first employee",
+        "text": "Learn what you need to register, report, and pay when you bring on staff.",
+        "linkText": "See hiring steps"
       }
 
     ]

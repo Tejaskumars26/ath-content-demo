@@ -2,6 +2,7 @@
 export const LANGUAGES: { code: string; label: string }[] = [
   { code: "en", label: "English" },
   { code: "es", label: "Español / Spanish" },
+  { code: "fr-FR", label: "Français / French" },
   { code: "pt-BR", label: "Português (Brasil) / Brazilian Portuguese" },
   { code: "ko", label: "한국어 / Korean" },
   { code: "gu", label: "ગુજરાતી / Gujarati" },

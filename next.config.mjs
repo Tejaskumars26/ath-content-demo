@@ -5,7 +5,7 @@ const nextConfig = {
   output: "standalone",
   // English is the source language; the others are filled by ATH translation Pull Requests.
   i18n: {
-    locales: ["en", "es", "pt-BR", "ko", "gu", "zh-CN", "yue", "ht", "ar"],
+    locales: ["en", "es", "fr-FR", "pt-BR", "ko", "gu", "zh-CN", "yue", "ht", "ar"],
     defaultLocale: "en",
   },
 };
