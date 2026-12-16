@@ -74,7 +74,15 @@
         "title": "Cierra tu negocio",
         "text": "Aprenda cómo cerrar su negocio correctamente, incluyendo la presentación de la declaración de impuestos final y la notificación a las partes interesadas.",
         "linkText": "Más información"
+      },
+      {
+        "id": "hire-employees",
+        "href": "/funding",
+        "title": "Contrata Contrata a tu primer empleado",
+        "text": "Infórmese sobre lo que necesita para registrarse, informar y pagar cuando contrate personal.",
+        "linkText": "Ver los pasos para la contratación"
       }
+
 
     ]
   }
