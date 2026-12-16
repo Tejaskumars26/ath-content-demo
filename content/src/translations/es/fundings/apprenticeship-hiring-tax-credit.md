@@ -11,7 +11,7 @@ status: first come, first served
 agency:
   - labor-department
 agencyContact: "Programas de desarrollo laboral: (555) 010-0300, apprenticeships@example.gov"
-callToActionText: Comprobar elegibilidad
+callToActionText: Verificar elegibilidad
 callToActionLink: https://www.example.gov/apprenticeship-credit
 dueDate: "2026-12-31"
 county:
