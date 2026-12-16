@@ -74,7 +74,15 @@
         "title": "Close your business",
         "text": "Learn how to close your business properly, including filing final taxes and notifying stakeholders.",
         "linkText": "Learn more"
+      },
+      {
+        "id": "hire-employees",
+        "href": "/funding",
+        "title": "Hire your first employee",
+        "text": "Learn what you need to register, report, and pay when you bring on staff.",
+        "linkText": "See hiring steps"
       }
+
 
     ]
   }
