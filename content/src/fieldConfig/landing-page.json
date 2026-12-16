@@ -67,6 +67,13 @@
         "title": "Grow your business",
         "text": "Learn how to grow your business, including marketing, sales, and customer service strategies.",
         "linkText": "Learn more"
+      },
+      {
+        "id": "business-closure",
+        "href": "/learn/business-closure",
+        "title": "Close your business",
+        "text": "Learn how to close your business properly, including filing final taxes and notifying stakeholders.",
+        "linkText": "Learn more"
       }
 
     ]
