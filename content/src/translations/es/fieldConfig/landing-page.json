@@ -67,6 +67,13 @@
         "title": "Haz crecer tu negocio",
         "text": "Aprende cómo hacer crecer tu negocio, incluyendo estrategias de marketing, ventas y servicio al cliente.",
         "linkText": "Más información"
+      },
+      {
+        "id": "business-closure",
+        "href": "/learn/business-closure",
+        "title": "Cierra tu negocio",
+        "text": "Aprenda cómo cerrar su negocio correctamente, incluyendo la presentación de la declaración de impuestos final y la notificación a las partes interesadas.",
+        "linkText": "Más información"
       }
 
     ]
