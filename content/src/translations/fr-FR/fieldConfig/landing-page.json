@@ -67,6 +67,13 @@
         "title": "Développez votre entreprise",
         "text": "Apprenez comment développer votre entreprise, notamment grâce à des stratégies de marketing, de vente et de service à la clientèle.",
         "linkText": "Apprendre encore plus"
+      },
+      {
+        "id": "business-closure",
+        "href": "/learn/business-closure",
+        "title": "Fermez votre entreprise entreprise",
+        "text": "Apprenez comment fermer votre entreprise correctement, notamment en déclarant vos impôts définitifs et en informant les parties prenantes.",
+        "linkText": "Apprendre encore plus"
       }
 
     ]
